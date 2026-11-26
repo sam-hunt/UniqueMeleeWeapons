@@ -83,4 +83,4 @@ Odyssey 引入了13种特化武器：这些独一无二的稀有变体会随机�
 [h2]相关链接[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - 源代码、错误报告、功能请求等
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] 姊妹模组
-主视觉美术与贴图由 [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyCheeseCake[/url] 制作
+主视觉美术与贴图由 [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url] 制作

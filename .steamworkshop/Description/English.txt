@@ -83,4 +83,4 @@ A: Check out [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - Source code, bug reports, feature requests etc
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] sibling mod
-Hero art and textures by [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyCheeseCake[/url]
+Hero art and textures by [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

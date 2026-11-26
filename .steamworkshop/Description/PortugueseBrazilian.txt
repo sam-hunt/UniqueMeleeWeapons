@@ -83,4 +83,4 @@ R: Confira [url=https://steamcommunity.com/sharedfiles/filedetails/?id=370726314
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - Código fonte, relatos de bugs, pedidos de funcionalidades etc
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] mod irmão
-Arte principal e texturas por [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyCheeseCake[/url]
+Arte principal e texturas por [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

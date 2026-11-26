@@ -83,4 +83,4 @@ A: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique
 [h2]링크[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - 소스 코드, 버그 제보, 기능 요청 등
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] 자매 MOD
-히어로 아트와 텍스처: [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcyCheeseCake[/url]
+히어로 아트와 텍스처: [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]
