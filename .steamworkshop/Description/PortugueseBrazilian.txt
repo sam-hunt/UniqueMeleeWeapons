@@ -15,7 +15,7 @@ Variantes únicas de faca, gládio, espada longa, lança, maça e machado de irr
 [/list]
 
 [h2]31 novas características de arma[/h2]
-As características são sorteadas a partir de 6 novas categorias, restritas pelo que a arma fisicamente é. Uma lança pode ter farpas, mas não aletas; uma maça pode ter cabeça de sino, mas não lâmina de navalha. Bênçãos psíquicas inexplicáveis sobre o usuário continuam sendo domínio exclusivo das armas de vínculo de persona; as placas de eltex chegam ao usuário do mesmo modo que o equipamento de eltex do próprio Royalty.
+As características são sorteadas a partir de 6 novas categorias, restritas pelo que a arma fisicamente é. Uma lança pode ter farpas, mas não aletas; uma maça pode ter cabeça de sino, mas não lâmina de navalha. Bênçãos psíquicas inexplicáveis sobre o usuário continuam sendo domínio das armas persona; as placas de eltex chegam ao usuário do mesmo modo que o equipamento de eltex do próprio Royalty.
 [list]
 [*][b]Cortante:[/b] lâmina de navalha, dentes de serra, monomolecular*, núcleo de plasma*
 [*][b]Perfurante:[/b] ponta de agulha, espigão perfurante, farpas, ponta envenenada, ponta opiácea
@@ -28,7 +28,7 @@ As características são sorteadas a partir de 6 novas categorias, restritas pel
 [i]*requer a DLC Royalty[/i]
 
 [h2]Novos efeitos corpo a corpo[/h2]
-A maioria dos campos de característica mais interessantes das armas únicas não funciona no combate corpo a corpo; o jogo só os lê para armas de fogo e armas de vínculo de persona. As novas características realmente fazem efeito:
+A maioria dos campos de característica mais interessantes das armas únicas não funciona no combate corpo a corpo; o jogo só os lê para armas de fogo e armas persona. As novas características realmente fazem efeito:
 [list]
 [*][b]Efeitos ao acertar:[/b] dano extra, atordoamentos, cambaleios, colapsos mentais, ferimentos sangrantes, acúmulo de tóxico e sedativo
 [*][b]Tipos de dano redirecionados:[/b] uma lâmina com dentes de serra causa ferimentos dilacerados, uma ponta envenenada causa dano tóxico
@@ -60,12 +60,12 @@ Sua colônia, suas regras:
 [hr][/hr]
 [h1]Compatibilidade com mods[/h1]
 [list]
-[*]Seguro para adicionar a jogos salvos já existentes
+[*]Adicionar a jogos salvos já existentes é seguro
 [*]Não é seguro remover, mas tudo pode ser desativado nas configurações do mod
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: totalmente integrado e ajustado, com custos de característica tematicamente coerentes
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: duas armas únicas de carcaça de guerra, presentes apenas quando o mod está carregado
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324]Vanilla Textures Expanded[/url]: a lança única acompanha o tamanho e a rotação redesenhados do VTE
-[*]As características corpo a corpo são completamente separadas das características exclusivas de armas à distância de Odyssey, e das características de vínculo de lâmina de Royalty
+[*]As características corpo a corpo são completamente separadas das características exclusivas de armas à distância de Odyssey, e dos traços de armas persona de Royalty
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url]: compatível. As características de penetração de armadura são reajustadas ao modelo de penetração do CE, e toda característica de efeito ao acertar, de bloqueio e de conversão de dano funciona no corpo a corpo do CE
 [/list]
 

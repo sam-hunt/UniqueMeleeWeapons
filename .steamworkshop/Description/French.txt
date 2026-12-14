@@ -3,19 +3,19 @@ Armes de mêlée uniques
 [h1]À propos[/h1]
 Odyssey a introduit 13 armes uniques : de rares variantes générées une seule fois, qui tirent au hasard jusqu'à 3 traits (parmi 42), des couleurs et des noms, obtenues via des quêtes et le butin du monde. Chacune d'entre elles est une « arme à feu ». La mêlée, elle, n'a rien reçu.
 
-Ce mod comble cette lacune. De nouvelles variantes uniques des armes de mêlée néolithiques et médiévales du jeu de base, fabricables en matériau, avec leur propre ensemble de nouveaux traits, de règles de nommage et de textures à double masque soignées. Sans oublier deux armes uniques de warcasket de facture industrielle avec Vanilla Factions Expanded - Pirates.
+Ce mod comble cette lacune. De nouvelles variantes uniques des armes de mêlée néolithiques et médiévales du jeu de base, dans le matériau de votre choix, avec leur propre ensemble de nouveaux traits, de règles de nommage et de textures à double masque soignées. Plus deux armes uniques de warcasket de facture industrielle avec Vanilla Factions Expanded - Pirates.
 
 [hr][/hr]
 [h2]8 armes de mêlée uniques (+2 avec VFE Pirates)[/h2]
 Des variantes uniques du couteau, du glaive, de l'épée longue, de la lance, de la masse et de la hache de brèche du jeu de base, ainsi que la hache et le marteau de guerre avec Royalty. Chacune hérite des outils et des statistiques de son arme de base.
 [list]
-[*][b]Fabricable en matériau[/b], contrairement aux armes uniques à distance d'Odyssey, si bien que les multiplicateurs de statistiques liés au matériau s'appliquent normalement
-[*][b]5 variantes artistiques dessinées à la main par arme[/b], avec une couleur d'accent unique et une teinte de matériau rendues simultanément mais indépendamment l'une de l'autre
+[*][b]Matériau au choix[/b], contrairement aux armes uniques à distance d'Odyssey, si bien que les multiplicateurs de statistiques liés au matériau s'appliquent normalement
+[*][b]5 variantes artistiques dessinées à la main par arme[/b], avec une couleur d'accent unique et une teinte de matériau rendues ensemble mais indépendamment
 [*][b]Épée large et marteau gravitationnel de warcasket[/b] avec VFE Pirates
 [/list]
 
 [h2]31 nouveaux traits d'arme[/h2]
-Les traits sont tirés parmi 6 nouvelles catégories, déterminées par la nature physique de l'arme. Une lance peut être barbelée mais pas à ailettes ; une masse peut être fondue en cloche mais pas au fil de rasoir. Les bénédictions psychiques inexpliquées sur l'utilisateur restent l'apanage des armes liées à l'âme de leur porteur ; le placage d'eltex atteint l'utilisateur de la même façon que l'équipement en eltex de Royalty.
+Les traits viennent de 6 nouvelles catégories, selon la nature physique de l'arme. Une lance peut être barbelée mais pas à ailettes ; une masse peut être fondue en cloche mais pas au fil de rasoir. Les bénédictions psychiques inexpliquées sur l'utilisateur restent l'apanage des armes intelligentes ; le placage d'eltex atteint l'utilisateur de la même façon que l'équipement en eltex de Royalty.
 [list]
 [*][b]Coupant :[/b] fil de rasoir, à dents de scie, mono-moléculaire*, à cœur de plasma*
 [*][b]Perçant :[/b] pointe d'aiguille, pointe perforante, barbelé, empoisonné, opiacé
@@ -28,9 +28,9 @@ Les traits sont tirés parmi 6 nouvelles catégories, déterminées par la natur
 [i]*nécessite le DLC Royalty[/i]
 
 [h2]Nouveaux effets de mêlée[/h2]
-La plupart des champs de trait intéressants des armes uniques ne fonctionnent pas en mêlée ; le jeu ne les lit que pour les armes à feu et les armes liées à l'âme de leur porteur. Les nouveaux traits, eux, agissent réellement :
+La plupart des champs de trait intéressants des armes uniques ne fonctionnent pas en mêlée ; le jeu ne les lit que pour les armes à feu et les armes intelligentes. Les nouveaux traits, eux, agissent réellement :
 [list]
-[*][b]Effets à l'impact :[/b] dégâts supplémentaires, étourdissements, titubations, effondrements mentaux, plaies saignantes, accumulation toxique et de sédatif
+[*][b]Effets à l'impact :[/b] dégâts supplémentaires, étourdissements, titubations, crises mentales, plaies saignantes, accumulation toxique et de sédatif
 [*][b]Types de dégâts redirigés :[/b] un fil à dents de scie ouvre des plaies déchiquetées, une pointe empoisonnée inflige des dégâts toxiques
 [*][b]Pénétration d'armure réglée indépendamment des dégâts[/b] (le jeu de base les lie généralement), et aussi par outil
 [*][b]Effets côté utilisateur :[/b] la difficulté à placer un coup avec une pointe d'aiguille, la chance de parer avec une garde à quillons, un placage et des garnitures d'eltex qui augmentent la sensibilité psychique ainsi que la limite et la récupération de l'échauffement neuronal (ou une doublure de plomb qui les amoindrit)
@@ -51,21 +51,21 @@ Un pendant à basse technologie de la quête des mercenaires anciens d'Odyssey. 
 Votre colonie, vos règles :
 [list]
 [*]Désactivez chaque arme individuellement si l'une d'elles ne vous convient pas.
-[*]Désactivez chaque trait individuellement, par exemple les traits ultratechnologiques pour les parties de plus basse technologie.
+[*]Désactivez chaque trait individuellement, par exemple les traits ultratechnologiques pour les parties à faible technologie.
 [*]Réglez les temps de recharge, les rayons et les durées des capacités.
 [*]Ajustez ou désactivez la fréquence de la quête de la bande de guerre.
-[*]Incluez-les rarement dans le stock des commerçants appropriés (désactivé par défaut).
+[*]Incluez rarement les armes dans le stock des commerçants appropriés (désactivé par défaut).
 [/list]
 
 [hr][/hr]
-[h1]Compatibilité avec d'autres mods[/h1]
+[h1]Compatibilité des mods[/h1]
 [list]
 [*]Peut être ajouté sans risque à une sauvegarde existante
-[*]Ne pas retirer sans précaution, mais tout peut être désactivé dans les paramètres du mod
+[*]Retirer le mod est risqué, mais tout peut être désactivé dans les paramètres du mod
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] : entièrement intégré et équilibré, avec des coûts de trait pensés selon leur thème
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url] : deux armes uniques de warcasket, présentes uniquement lorsque le mod est chargé
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2016436324]Vanilla Textures Expanded[/url] : la lance unique s'accorde à la taille et à la rotation redessinées de VTE
-[*]Les traits de mêlée sont totalement distincts des traits à distance propres à Odyssey et des traits à lien de lame de Royalty
+[*]Les traits de mêlée sont totalement distincts des traits à distance propres à Odyssey et des traits d'arme intelligente de Royalty
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]Combat Extended[/url] : pris en charge. Les traits de pénétration d'armure sont réajustés au modèle de pénétration de CE, et chaque trait d'impact, de parade et de conversion de dégâts fonctionne avec la mêlée de CE
 [/list]
 
@@ -75,12 +75,12 @@ Votre colonie, vos règles :
 R : Oui. Le système d'armes uniques d'Odyssey est nécessaire. Royalty et VFE Pirates ne sont pas nécessaires, mais chacun débloque des armes ou des traits supplémentaires, comme indiqué plus haut.
 
 [b]Q : Comment puis-je obtenir ces armes ?[/b]
-R : De la même façon que les armes uniques à distance d'Odyssey : récompenses de quête, caisses scellées, pêche et butin généré à la création de la carte peuvent toutes les tirer au sort. Ainsi que la nouvelle quête de bande de guerre propre à ce mod, et le stock des commerçants si l'option est activée dans les paramètres.
+R : De la même façon que les armes uniques à distance d'Odyssey : récompenses de quête, caisses scellées, pêche et butin généré à la création de la carte peuvent toutes les tirer au sort. Ainsi que la quête de bande de guerre de ce mod, et le stock des commerçants si l'option est activée.
 
 [b]Q : Mais elles sont tellement rares ! Et les traits et les couleurs ne sont pas ceux que je veux ![/b]
-R : Jetez un œil à [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url], toutes les armes y sont entièrement prises en charge.
+R : Consultez [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url], toutes les armes y sont entièrement prises en charge.
 
 [h2]Liens[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - Code source, rapports de bug, demandes de fonctionnalités, etc.
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] mod jumeau
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url] mod frère
 Illustrations et textures principales par [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]

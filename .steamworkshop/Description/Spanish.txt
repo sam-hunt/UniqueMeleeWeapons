@@ -28,7 +28,7 @@ Los rasgos se sortean entre 6 categorías nuevas, condicionadas por lo que el ar
 [i]*requiere el DLC Royalty[/i]
 
 [h2]Nuevos efectos cuerpo a cuerpo[/h2]
-La mayoría de los campos de rasgo más interesantes de las armas únicas no funcionan en cuerpo a cuerpo; el juego solo los lee para armas de fuego y armas vinculadas a una persona. Los rasgos nuevos sí actúan de verdad:
+La mayoría de los campos de rasgo más interesantes de las armas únicas no funcionan en cuerpo a cuerpo; el juego solo los lee para armas de fuego y armas vinculadas a una persona. Los rasgos nuevos sí funcionan:
 [list]
 [*][b]Efectos al golpear:[/b] daño extra, aturdimientos, tambaleos, colapsos mentales, heridas sangrantes, acumulación tóxica y de sedante
 [*][b]Tipos de daño redirigidos:[/b] un filo serrado desgarra heridas irregulares, una punta envenenada inflige tóxico
@@ -60,7 +60,7 @@ Tu colonia, tus reglas:
 [hr][/hr]
 [h1]Compatibilidad de mods[/h1]
 [list]
-[*]Seguro añadirlo a partidas guardadas existentes
+[*]Se puede añadir sin riesgo a partidas guardadas existentes
 [*]No es seguro quitarlo, pero todo puede desactivarse desde los ajustes del mod
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url]: totalmente integrado y ajustado, con costes de rasgo resueltos con sentido temático
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948]Vanilla Factions Expanded - Pirates[/url]: dos armas únicas para ataúd de guerra, presentes solo cuando está cargado
