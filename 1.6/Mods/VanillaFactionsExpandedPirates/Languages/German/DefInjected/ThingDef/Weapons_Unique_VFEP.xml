@@ -11,8 +11,9 @@
        1.6/Languages/German/DefInjected/ThingDef/Weapons_Unique.xml, which would
        error on startup for players without VFE Pirates. Style conventions for
        these entries are documented in that file's header comment.
-       "Warcasket" = Kriegssarg (m.), a coined family term (no readable German
-       community pack); the compound is hyphenated, as in vanilla's
+       "Warcasket" = Kriegssarg (m.), a coined family term kept over the one
+       community pack's Kriegsläufer (the translate skill's German glossary
+       has the reasons); the compound is hyphenated, as in vanilla's
        Hightech-Fabrikation. -->
 
   <!-- EN: unique warcasket broadsword -->
