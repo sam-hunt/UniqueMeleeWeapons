@@ -1,21 +1,21 @@
 Einzigartige Nahkampfwaffen
 
 [h1]Über die Mod[/h1]
-Odyssey führte 13 einzigartige Waffen ein: seltene Einzelstücke, die zufällig bis zu 3 Merkmale (aus 42), Farben und Namen erhalten, erhältlich aus Quests und Beute in der Welt. Jede einzelne davon ist eine "Schusswaffe". Der Nahkampf ging leer aus.
+Odyssey führte 13 einzigartige Waffen ein: seltene Einzelstücke, die zufällig bis zu 3 Merkmale (aus 42), Farben und Namen erhalten und aus Quests und Beute in der Welt stammen. Jede einzelne davon ist eine "Schusswaffe". Der Nahkampf ging leer aus.
 
-Diese Mod schließt diese Lücke. Neue einzigartige Varianten von neolithischen und mittelalterlichen Nahkampfwaffen des Grundspiels, mit wählbarem Material und mit eigenen neuen Merkmalen, Namensregeln und sauberen, doppelt maskierten Texturen. Dazu zwei industrielle einzigartige Kriegssarg-Waffen mit Vanilla Factions Expanded - Pirates.
+Diese Mod schließt die Lücke. Neue einzigartige Varianten von neolithischen und mittelalterlichen Nahkampfwaffen des Grundspiels, aus verschiedenen Materialien und mit eigenen neuen Merkmalen, Namensregeln und sauberen, doppelt maskierten Texturen. Dazu zwei industrielle einzigartige Kriegssarg-Waffen mit Vanilla Factions Expanded - Pirates.
 
 [hr][/hr]
 [h2]8 einzigartige Nahkampfwaffen (+2 mit VFE Pirates)[/h2]
 Einzigartige Varianten von Messer, Gladius, Langschwert, Speer, Streitkolben und Durchbruchsaxt aus dem Grundspiel, dazu Axt und Kriegshammer mit Royalty. Jede erbt Werkzeuge und Statistikwerte ihrer Grundwaffe.
 [list]
-[*][b]Material wählbar[/b], anders als bei Odysseys einzigartigen Fernkampfwaffen, sodass Materialmultiplikatoren auf Statistikwerte normal gelten
+[*][b]Aus verschiedenen Materialien[/b], anders als bei Odysseys einzigartigen Fernkampfwaffen, sodass Materialmultiplikatoren auf Statistikwerte normal gelten
 [*][b]5 handgezeichnete Grafikvarianten pro Waffe[/b], mit einzigartiger Akzentfarbe und unabhängig gerenderter Materialtönung
 [*][b]Kriegssarg-Breitschwert und -Gravitationshammer[/b] mit VFE Pirates
 [/list]
 
 [h2]31 neue Waffenmerkmale[/h2]
-Merkmale werden aus 6 neuen Kategorien gewürfelt, je nach Bauart der Waffe. Ein Speer kann Widerhaken tragen, aber nicht gerippt sein; ein Streitkolben kann glockengegossen sein, aber nicht rasierscharf. Unerklärte psychische Segnungen des Trägers bleiben die Domäne von Personawaffen; Eltex-Plattierung erreicht den Träger auf dieselbe Weise wie Royaltys eigene Eltex-Ausrüstung.
+Merkmale werden aus 6 neuen Kategorien gewürfelt, je nach Bauart der Waffe. Ein Speer kann Widerhaken tragen, aber nicht gerippt sein; ein Streitkolben kann glockengegossen sein, aber nicht rasierscharf. Unerklärte mentale Segnungen für den Träger bleiben die Domäne von Personawaffen; Eltex-Plattierung wirkt auf den Träger auf dieselbe Weise wie Royaltys eigene Eltex-Ausrüstung.
 [list]
 [*][b]Schnitt:[/b] rasierscharf, gezahnt, monomolekular*, plasmaumhüllt*
 [*][b]Stich:[/b] Nadelspitze, Panzerdorn, Widerhaken, vergiftet, opiatbeschichtet
@@ -28,13 +28,13 @@ Merkmale werden aus 6 neuen Kategorien gewürfelt, je nach Bauart der Waffe. Ein
 [i]*erfordert Royalty-DLC[/i]
 
 [h2]Neue Nahkampfeffekte[/h2]
-Die interessantesten Felder von Waffenmerkmalen für einzigartige Waffen funktionieren im Nahkampf nicht; das Spiel liest sie nur für Schusswaffen und Personawaffen aus. Die neuen Merkmale haben dagegen echte Wirkung:
+Die meisten interessanten Merkmalseffekte einzigartiger Waffen funktionieren im Nahkampf nicht; das Spiel wertet sie nur für Schusswaffen und Personawaffen aus. Die neuen Merkmale haben dagegen echte Wirkung:
 [list]
 [*][b]Treffereffekte:[/b] zusätzlicher Schaden, Betäubung, Taumeln, mentale Zusammenbrüche, blutende Wunden, Vergiftung und Sedierung
 [*][b]Umgeleitete Schadensarten:[/b] eine gezahnte Schneide reißt ausgefranste Wunden, eine vergiftete Spitze verursacht Vergiftung
 [*][b]Rüstungsdurchdringung getrennt vom Schaden abgestimmt[/b] (im Grundspiel normalerweise gekoppelt), auch pro Werkzeug
 [*][b]Effekte auf Seiten des Trägers:[/b] die Trefferschwierigkeit einer Nadelspitze, die Parierchance eines Parierstangen-Handschutzes, Eltex-Plattierung und -Beschläge, die mentale Sensibilität sowie Limit und Rückgangsrate der Neuralhitze erhöhen (oder eine Bleiverkleidung, die diese Werte dämpft)
-[*][b]Erzwungene Körperfarbe:[/b] karbonschwarz, emailviolett, monomolekularweiß, plasmaorange, blutrot, eltexmint
+[*][b]Feste Grundfarbe der Waffe:[/b] karbonschwarz, emailviolett, monomolekularweiß, plasmaorange, blutrot, eltexmint
 [/list]
 
 [h2]Neue aktive Fähigkeiten[/h2]
@@ -44,17 +44,17 @@ Die interessantesten Felder von Waffenmerkmalen für einzigartige Waffen funktio
 [/list]
 [b]Mehr ist in Planung[/b], Ideen sind willkommen!
 
-[h2]Neue Kriegerbande-Quest[/h2]
+[h2]Neue Kriegerbanden-Quest[/h2]
 Ein Pendant für niedrige Techstufen zu Odysseys Quest der antiken Söldner. Ein umherziehender Kriegszug von Ureinwohnern hat sich in einer verlassenen Siedlung verschanzt, und ihr Häuptling trägt eine einzigartige Nahkampfwaffe. Schalte den Anführer aus, und die Waffe gehört dir.
 
 [h2]Einstellungen[/h2]
 Deine Kolonie, deine Regeln:
 [list]
 [*]Schalte einzelne Waffen ab, wenn dir eine nicht gefällt.
-[*]Schalte Merkmale einzeln ab, etwa die hochmodernen für Durchläufe auf niedrigerer Techstufe.
+[*]Schalte Merkmale einzeln ab, etwa die der Techstufe Ultra für Durchläufe auf niedrigerer Techstufe.
 [*]Passe Abklingzeiten, Radien und Dauer der Fähigkeiten an.
-[*]Passe die Häufigkeit der Kriegerbande-Quest an oder deaktiviere die Quest.
-[*]Nimm die Waffen sparsam in den Bestand passender Händler auf (standardmäßig aus).
+[*]Passe die Häufigkeit der Kriegerbanden-Quest an oder deaktiviere die Quest.
+[*]Lass die Waffen selten im Bestand passender Händler erscheinen (standardmäßig aus).
 [/list]
 
 [hr][/hr]
@@ -71,11 +71,11 @@ Deine Kolonie, deine Regeln:
 
 [hr][/hr]
 [h1]FAQ[/h1]
-[b]F: Brauche ich DLC, um das hier zu nutzen?[/b]
+[b]F: Brauche ich DLCs, um das hier zu nutzen?[/b]
 A: Ja. Odysseys System für einzigartige Waffen wird benötigt. Royalty und VFE Pirates werden nicht benötigt, schalten aber jeweils zusätzliche Waffen oder Merkmale frei, wie oben beschrieben.
 
 [b]F: Wie bekomme ich die Waffen?[/b]
-A: Auf die gleiche Weise wie Odysseys einzigartige Fernkampfwaffen: Sie können als Questbelohnung, in versiegelten Kisten, beim Angeln und in der Beute bei der Kartengenerierung vorkommen. Außerdem gibt es die neue Kriegerbande-Quest dieser Mod und, wenn in den Einstellungen aktiviert, den Händlerbestand.
+A: Auf die gleiche Weise wie Odysseys einzigartige Fernkampfwaffen: Sie können als Questbelohnung, in versiegelten Kisten, beim Angeln und in der Beute bei der Kartengenerierung vorkommen. Außerdem gibt es die neue Kriegerbanden-Quest dieser Mod und, wenn in den Einstellungen aktiviert, den Händlerbestand.
 
 [b]F: Aber sie sind so selten! Und die Merkmale und Farben sind nicht das, was ich will![/b]
 A: Wirf einen Blick auf [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url], alle Waffen werden vollständig unterstützt.
@@ -83,4 +83,4 @@ A: Wirf einen Blick auf [url=https://steamcommunity.com/sharedfiles/filedetails/
 [h2]Links[/h2]
 [url=https://github.com/sam-hunt/UniqueMeleeWeapons]GitHub[/url] - Quellcode, Fehlerberichte, Funktionswünsche usw.
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3707263149]Unique Weapons Unbound[/url], Schwestermod
-Heldengrafiken und Texturen von [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]
+Titelbild und Texturen von [url=https://steamcommunity.com/profiles/76561198094174176/myworkshopfiles/?appid=294100]IcingWithCheeseCake[/url]
