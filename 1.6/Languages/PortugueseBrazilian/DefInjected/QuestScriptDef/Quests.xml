@@ -56,7 +56,7 @@
     <li>location(atLandmark==false)->The warriors are hiding out in an abandoned settlement.</li>
   -->
   <!-- Modelled on Odyssey's pt-BR Script_AncientMercenaries, the sibling this quest was built from:
-       [discoveryMethod] is used bare (pt-BR supplies it no case markers, unlike German), and its
+       [discoveryMethod] is used bare (pt-BR supplies it no case markers), and its
        renderings of "uma arma [WEAPON_quality] única", "O grupo contém:" and "Se você conseguir
        capturar ou matar o líder..." are reused verbatim. Prose is você-form, as all pt-BR Core prose
        is. [LEADER_nameDef] and [landmarkName] resolve to bare names with no article, so the preceding
@@ -78,7 +78,7 @@
     <li>questMapText->a master-forged weapon</li>
     <li>questMapText->savage warriors</li>
   -->
-  <!-- Only the plain subject / questMapFeature / questMapText families are needed: unlike German,
+  <!-- Only the plain subject / questMapFeature / questMapText families are needed:
        pt-BR consumes no oblique case forms of these. "desenho de" and "esboço de" follow Odyssey's
        own pt-BR wording for the same two map features. -->
   <UMW_OpportunitySite_Warband.questSubjectRules.rulesStrings>

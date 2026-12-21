@@ -11,10 +11,10 @@ is `PortugueseBrazilian` (tar: `PortugueseBrazilian (Português
 Brasileiro).tar`) — European `Portuguese` is a wholly separate language.
 
 `PostProcessThingLabelForRelic` is the **base** implementation here (returns
-`null` for any label containing a space), so unlike German there is no
+`null` for any label containing a space), so there is no
 hardcoded noun list constraining this mod's `ThingDef` weapon labels.
 `labelNoun`-style constructions also carry the indefinite article (`um
-corte`, `uma facada`, `uma queimadura`) — the shape de/es/fr share and
+corte`, `uma facada`, `uma queimadura`) — the shape es/fr share and
 ja/ko/zh lack.
 
 ## Name grammar: pt-BR is the PREPOSED case, and it is the tightest constraint of any language so far
@@ -55,8 +55,7 @@ theirs.
   free choice of invariant epithets in the trait's semantic field, not a
   literal rendering.** They are alternative flavour epithets for a
   generated name, not terminology; `label` and `description` stay
-  literal. This is the same trade the de pass made for uninflected stems,
-  one notch tighter. Worked departures from the 2026-07-29 run: gold drops
+  literal. Worked departures from the 2026-07-29 run: gold drops
   the metal entirely for shine (`reluzente`, `resplandecente`, since
   `dourado`/`áureo` both inflect); "crystalline" becomes `impalpável`;
   "charred" becomes `incombustível`; `-forme` shape adjectives were the way
@@ -78,14 +77,14 @@ theirs.
   `plastiaço`, `madeira`, `jade`, `ouro`, `prata`, `urânio`), so `de` +
   material never contracts and never elides. But English's
   `weapon_adjective->[stuff_adjective]` lands in the **preposed** slot, so
-  a `de …` value reads "de aço espada longa". Drop that rule as the de
-  pass did, and build only postposed `r_weapon_name` patterns
+  a `de …` value reads "de aço espada longa". Drop that rule
+  and build only postposed `r_weapon_name` patterns
   (`[weapon_noun] de [stuff_adjective]`), article-free. Dropping an entry
   is safe — the checker enforces no `<li>`-count parity on list-valued
   keys.
 - **Battle-log `rulesStrings` are preterite** (`esquivou`, `desviou`,
-  `raspou`, `deslizou`, `acertou`) — as in es, not fr's passé composé or
-  de's Präteritum. `[skillAdv]` values are `-mente` adverbs
+  `raspou`, `deslizou`, `acertou`) — as in es, not fr's passé composé.
+  `[skillAdv]` values are `-mente` adverbs
   (`incompetentemente`, `desajeitadamente`, `proficientemente`), and Core
   places `[skillAdvMaybe]` **before** the verb in `r_logentry`.
 - **Quest grammar is the simple kind**, like es and fr: `[discoveryMethod]`
@@ -96,13 +95,13 @@ theirs.
   única` and `Se você conseguir capturar ou matar o líder, poderá pegar
   essa arma única.` (also `O grupo contém:`).
 
-**The trait row is INVERTED relative to de and es, which is the easiest
+**The trait row is INVERTED relative to es, which is the easiest
 single mistake to make here.** pt-BR `WeaponTraits` and
 `Stat_ThingUniqueWeaponTrait_Label` are both **`Características`**, while
 Core's pawn-trait `Traits` **and** Royalty's
 `Stat_Thing_PersonaWeaponTrait_Label` are both **`Traços`**. So
 `características` is *our* word and `traços` belongs to pawn traits and
-PWU's persona domain. In de and es all three collapse; in fr they never
+PWU's persona domain. In es all three collapse; in fr they never
 collide; pt-BR splits them the other way round from ja.
 
 ## Weapon-domain vocabulary
@@ -127,7 +126,7 @@ collide; pt-BR splits them the other way round from ja.
 | bandaged / sutured / set | `enfaixado` / `suturado` / `fixado` — bare masculine even on feminine wounds | | Core `HediffComp_TendDuration`, uniform across 12+ defs |
 | woozy / sedated / wearing off | `tonto` / `sedado` / `ficando tonto` | | Core `Anesthetic.stages.*`. **Do not spend `tonto` or `sedado` elsewhere**; `ficando tonto` labels the *decay* direction, so leave it free too |
 | blood loss / toxic buildup / anesthetic | `perda de sangue` / `acúmulo tóxico` / `anestésico` | | Core |
-| **Dodge (TextMote)** | **`Esquiva`** — a NOUN, so a parry mote must be a noun too | a participle | Core `TextMote_Dodge`. de and es use participles here; pt-BR and fr use nouns |
+| **Dodge (TextMote)** | **`Esquiva`** — a NOUN, so a parry mote must be a noun too | a participle | Core `TextMote_Dodge`. es uses participles here; pt-BR and fr use nouns |
 | **stagger** | **`cambalear`** (verb) / `cambaleio` | `escalonado` | Core `StoppingPowerExplanation`: "farão o alvo **cambalear**". `StaggerDurationFactor.label` = `multiplicador de tempo escalonado` and its desc `desaceleração escalonada` are vanilla **mistranslations** (escalonado = tiered/phased, not stumbling) — do not propagate, exactly as in fr |
 | melee armor penetration / melee damage multiplier | `penetração de armadura corpo-a-corpo` / `multiplicador de dano corpo a corpo` | | Core StatDefs — vanilla is inconsistent on the hyphens; match the anchor the screen shows. Unhyphenated `corpo a corpo` wins 56:9 overall |
 | move speed / max hit points / deterioration / flammability / market value | `velocidade de movimento` / `pontos de vida máximo` (sic, vanilla singular) / `taxa de deterioração` / `inflamabilidade` / `valor de mercado` | | Core StatDefs |
@@ -148,7 +147,7 @@ The six Odyssey ports have official pt-BR labels, and descriptions matching
 our English word for word for four of them — copy those verbatim
 (`ornamental`, `feia`, `incrustação de ouro`, `incrustação de jade`).
 `Lightweight` (`leve`) and `Cumbersome` (`desajeitado`) need only their
-aim-vs-swing clause adapted. As in ko/de/es/fr, Odyssey's `Ugly` adjective
+aim-vs-swing clause adapted. As in ko/es/fr, Odyssey's `Ugly` adjective
 *indices* differ from ours (its EN order is monstrous/crude/ugly, ours is
 crude/ugly/monstrous), so re-map by meaning — then replace all six ports'
 adjectives with invariant forms per the rule above.
