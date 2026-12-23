@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: unique breach axe -->
+  <UMW_BreachAxe_Unique.label>einzigartige Durchbruchsaxt</UMW_BreachAxe_Unique.label>
+
+  <!-- EN: A breach axe with customized parts. -->
+  <UMW_BreachAxe_Unique.description>Eine einzigartige Durchbruchsaxt mit angepassten Teilen.</UMW_BreachAxe_Unique.description>
+
+  <!-- EN: handle -->
+  <UMW_BreachAxe_Unique.tools.handle.label>Griff</UMW_BreachAxe_Unique.tools.handle.label>
+
+  <!-- EN: head -->
+  <UMW_BreachAxe_Unique.tools.head.label>Kopf</UMW_BreachAxe_Unique.tools.head.label>
+
+  <!-- EN: charge -->
+  <UMW_BreachAxe_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_BreachAxe_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_BreachAxe_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_BreachAxe_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: breacher -->
+  <UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.0>|M|Durchbrecher</UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: axe -->
+  <UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.1>|F|Axt</UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: breaker -->
+  <UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.2>|M|Brecher</UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: head -->
+  <UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.3>|M|Kopf</UMW_BreachAxe_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+
+  <!-- EN: unique gladius -->
+  <UMW_Gladius_Unique.label>einzigartiger Gladius</UMW_Gladius_Unique.label>
+
+  <!-- EN: A gladius with customized parts. -->
+  <UMW_Gladius_Unique.description>Ein einzigartiger Gladius mit angepassten Teilen.</UMW_Gladius_Unique.description>
+
+  <!-- EN: handle -->
+  <UMW_Gladius_Unique.tools.handle.label>Griff</UMW_Gladius_Unique.tools.handle.label>
+
+  <!-- EN: point -->
+  <UMW_Gladius_Unique.tools.point.label>Spitze</UMW_Gladius_Unique.tools.point.label>
+
+  <!-- EN: edge -->
+  <UMW_Gladius_Unique.tools.edge.label>Klinge</UMW_Gladius_Unique.tools.edge.label>
+
+  <!-- EN: charge -->
+  <UMW_Gladius_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_Gladius_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_Gladius_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_Gladius_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: gladius -->
+  <UMW_Gladius_Unique.comps.5.namerLabels.0>|M|Gladius</UMW_Gladius_Unique.comps.5.namerLabels.0>
+
+  <!-- EN: blade -->
+  <UMW_Gladius_Unique.comps.5.namerLabels.1>|F|Klinge</UMW_Gladius_Unique.comps.5.namerLabels.1>
+
+  <!-- EN: sword -->
+  <UMW_Gladius_Unique.comps.5.namerLabels.2>|N|Schwert</UMW_Gladius_Unique.comps.5.namerLabels.2>
+
+  <!-- EN: edge -->
+  <UMW_Gladius_Unique.comps.5.namerLabels.3>|F|Schneide</UMW_Gladius_Unique.comps.5.namerLabels.3>
+
+
+  <!-- EN: unique knife -->
+  <UMW_Knife_Unique.label>einzigartiges Messer</UMW_Knife_Unique.label>
+
+  <!-- EN: A knife with customized parts. -->
+  <UMW_Knife_Unique.description>Ein einzigartiges Messer mit angepassten Teilen.</UMW_Knife_Unique.description>
+
+  <!-- EN: handle -->
+  <UMW_Knife_Unique.tools.handle.label>Griff</UMW_Knife_Unique.tools.handle.label>
+
+  <!-- EN: blade -->
+  <UMW_Knife_Unique.tools.blade.label>Klinge</UMW_Knife_Unique.tools.blade.label>
+
+  <!-- EN: point -->
+  <UMW_Knife_Unique.tools.point.label>Spitze</UMW_Knife_Unique.tools.point.label>
+
+  <!-- EN: charge -->
+  <UMW_Knife_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_Knife_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_Knife_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_Knife_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: knife -->
+  <UMW_Knife_Unique.comps.5.namerLabels.0>|N|Messer</UMW_Knife_Unique.comps.5.namerLabels.0>
+
+  <!-- EN: blade -->
+  <UMW_Knife_Unique.comps.5.namerLabels.1>|F|Klinge</UMW_Knife_Unique.comps.5.namerLabels.1>
+
+  <!-- EN: dagger -->
+  <UMW_Knife_Unique.comps.5.namerLabels.2>|M|Dolch</UMW_Knife_Unique.comps.5.namerLabels.2>
+
+  <!-- EN: edge -->
+  <UMW_Knife_Unique.comps.5.namerLabels.3>|F|Schneide</UMW_Knife_Unique.comps.5.namerLabels.3>
+
+
+  <!-- EN: unique longsword -->
+  <UMW_LongSword_Unique.label>einzigartiges Langschwert</UMW_LongSword_Unique.label>
+
+  <!-- EN: A longsword with customized parts. -->
+  <UMW_LongSword_Unique.description>Ein einzigartiges Langschwert mit angepassten Teilen.</UMW_LongSword_Unique.description>
+
+  <!-- EN: handle -->
+  <UMW_LongSword_Unique.tools.handle.label>Griff</UMW_LongSword_Unique.tools.handle.label>
+
+  <!-- EN: point -->
+  <UMW_LongSword_Unique.tools.point.label>Spitze</UMW_LongSword_Unique.tools.point.label>
+
+  <!-- EN: edge -->
+  <UMW_LongSword_Unique.tools.edge.label>Klinge</UMW_LongSword_Unique.tools.edge.label>
+
+  <!-- EN: charge -->
+  <UMW_LongSword_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_LongSword_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_LongSword_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_LongSword_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: longsword -->
+  <UMW_LongSword_Unique.comps.5.namerLabels.0>|N|Langschwert</UMW_LongSword_Unique.comps.5.namerLabels.0>
+
+  <!-- EN: blade -->
+  <UMW_LongSword_Unique.comps.5.namerLabels.1>|F|Klinge</UMW_LongSword_Unique.comps.5.namerLabels.1>
+
+  <!-- EN: sword -->
+  <UMW_LongSword_Unique.comps.5.namerLabels.2>|N|Schwert</UMW_LongSword_Unique.comps.5.namerLabels.2>
+
+  <!-- EN: edge -->
+  <UMW_LongSword_Unique.comps.5.namerLabels.3>|F|Schneide</UMW_LongSword_Unique.comps.5.namerLabels.3>
+
+
+  <!-- EN: unique mace -->
+  <UMW_Mace_Unique.label>einzigartiger Streitkolben</UMW_Mace_Unique.label>
+
+  <!-- EN: A mace with customized parts. -->
+  <UMW_Mace_Unique.description>Ein einzigartiger Streitkolben mit angepassten Teilen.</UMW_Mace_Unique.description>
+
+  <!-- EN: handle -->
+  <UMW_Mace_Unique.tools.handle.label>Griff</UMW_Mace_Unique.tools.handle.label>
+
+  <!-- EN: head -->
+  <UMW_Mace_Unique.tools.head.label>Kopf</UMW_Mace_Unique.tools.head.label>
+
+  <!-- EN: charge -->
+  <UMW_Mace_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_Mace_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_Mace_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_Mace_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: mace -->
+  <UMW_Mace_Unique.comps.5.namerLabels.0>|M|Streitkolben</UMW_Mace_Unique.comps.5.namerLabels.0>
+
+  <!-- EN: bludgeon -->
+  <UMW_Mace_Unique.comps.5.namerLabels.1>|M|Knüppel</UMW_Mace_Unique.comps.5.namerLabels.1>
+
+  <!-- EN: club -->
+  <UMW_Mace_Unique.comps.5.namerLabels.2>|F|Keule</UMW_Mace_Unique.comps.5.namerLabels.2>
+
+  <!-- EN: head -->
+  <UMW_Mace_Unique.comps.5.namerLabels.3>|M|Kopf</UMW_Mace_Unique.comps.5.namerLabels.3>
+
+
+  <!-- EN: unique spear -->
+  <UMW_Spear_Unique.label>einzigartiger Speer</UMW_Spear_Unique.label>
+
+  <!-- EN: A spear with customized parts. -->
+  <UMW_Spear_Unique.description>Ein einzigartiger Speer mit angepassten Teilen.</UMW_Spear_Unique.description>
+
+  <!-- EN: shaft -->
+  <UMW_Spear_Unique.tools.shaft.label>Schaft</UMW_Spear_Unique.tools.shaft.label>
+
+  <!-- EN: point -->
+  <UMW_Spear_Unique.tools.point.label>Spitze</UMW_Spear_Unique.tools.point.label>
+
+  <!-- EN: charge -->
+  <UMW_Spear_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>Ladung</UMW_Spear_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <UMW_Spear_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>klingt gerade ab</UMW_Spear_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: spear -->
+  <UMW_Spear_Unique.comps.5.namerLabels.0>|M|Speer</UMW_Spear_Unique.comps.5.namerLabels.0>
+
+  <!-- EN: lance -->
+  <UMW_Spear_Unique.comps.5.namerLabels.1>|F|Lanze</UMW_Spear_Unique.comps.5.namerLabels.1>
+
+  <!-- EN: pike -->
+  <UMW_Spear_Unique.comps.5.namerLabels.2>|F|Pike</UMW_Spear_Unique.comps.5.namerLabels.2>
+
+  <!-- EN: point -->
+  <UMW_Spear_Unique.comps.5.namerLabels.3>|F|Spitze</UMW_Spear_Unique.comps.5.namerLabels.3>
+
+  <!-- UMW_Warhammer_Unique and UMW_Axe_Unique (Royalty-gated) moved to
+       1.6/Mods/Royalty/Languages/German/DefInjected/ThingDef/Weapons_Unique.xml:
+       MayRequire is ignored on DefInjected entries, so the gate has to be the
+       LoadFolders compat root, not an attribute here. -->
+
+</LanguageData>

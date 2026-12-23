@@ -1,7 +1,7 @@
 # Glossary — UMW-specific terminology
 
 These per-language files (`Russian.md`, `Japanese.md`, `ChineseSimplified.md`,
-`Korean.md`, `Spanish.md`, `French.md`,
+`Korean.md`, `German.md`, `Spanish.md`, `French.md`,
 `PortugueseBrazilian.md`) hold everything about a language's translation
 that is specific to Unique Melee Weapons: weapon-trait and unique-weapon
 vocabulary, the base melee weapon names, tool-part labels, DamageDef/
@@ -19,7 +19,8 @@ settlement, goodwill, quest, quality tiers, tech levels, and so on) — live
 upstream in the `l10n/` submodule at `l10n/languages/<Language>.md`
 (canonical checkout: `~/dev/rimworld-l10n`), since they apply to any mod in
 the family, not just this one. The same is true of the generic RulePackDef
-naming-grammar *techniques* (Spanish's parallel symbol families, French's rule-level constraints,
+naming-grammar *techniques* (German's inline `|M|`/`|F|`/`|N|` markers,
+Spanish's parallel symbol families, French's rule-level constraints,
 Portuguese's literal `(a)` hedge) — only the worked application of a
 technique to this mod's own def fields belongs here.
 

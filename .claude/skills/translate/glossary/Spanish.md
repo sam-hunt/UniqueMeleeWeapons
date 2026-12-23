@@ -21,8 +21,8 @@ separate language needing its own pass).
   ? o : a}.`), while a bare-participle `injuryProps.destroyedLabel` takes a
   capitalized `(a)` (`Lacerado(a)`, `Seccionado(a)`, `Quemado(a)`).
 - `labelNoun` **carries the indefinite article** (`un corte`, `una
-  puñalada`, `una quemadura`) — a shape ja/ko/zh
-  don't have.
+  puñalada`, `una quemadura`) — the same shape German has and ja/ko/zh
+  don't.
 
 ## `RulePackDef` naming grammar — this mod's own fields
 
@@ -31,7 +31,8 @@ Spanish solves name-grammar gender by splitting parallel symbol families
 l10n submodule for the generic technique), which constrains this mod's own
 fields:
 
-- **`namerLabels` are bare lowercase nouns with NO markers**. Odyssey's es namer never puts an article or an
+- **`namerLabels` are bare lowercase nouns with NO markers** — the exact
+  inverse of German. Odyssey's es namer never puts an article or an
   agreeing adjective beside `[weapon_type]`, precisely because its gender
   is unknowable there.
 - **`traitAdjectives` must be GENDER-INVARIANT**, because they postpose
@@ -55,8 +56,8 @@ fields:
   `badass_adjective` list survives but is referenced by no rule — dead
   weight in es.
 
-**The stuff frame inverts, and here the `weapon_adjective` rule SURVIVES.**
-Core es `ThingMadeOfStuffLabel`
+**The stuff frame inverts, and here the `weapon_adjective` rule SURVIVES**
+(unlike German, where it had to be dropped). Core es `ThingMadeOfStuffLabel`
 is `{1} de {0}`, and es `stuffProps.stuffAdjective` values are bare nouns
 (`acero`, `plastiacero`, `madera`, `jade`, `oro`, plus pre-framed `piel
 gruesa` / `cuero ligero`). Because es `weapon_adjective` is *already*
@@ -69,7 +70,7 @@ tropezó`, `se tambaleó`, `se resbaló`, `saltó`) — not the perfect. es
 `[skillAdv]` values are adverbs (`incompetentemente`, `ineptamente`), and
 Core places `[skillAdvMaybe]` *before* the verb.
 
-**Quest grammar is simple.** `[discoveryMethod]`
+**Quest grammar is markedly simpler than German's.** `[discoveryMethod]`
 carries no case markers in es — Odyssey uses it bare (`[discoveryMethod] la
 ubicación de una infame compañía de mercenarios.`) — so there is nothing to
 `{replace:}` away, and `questSubjectRules` needs only the plain `subject` /
@@ -78,7 +79,7 @@ variants. Two Odyssey es renderings are worth reusing verbatim: `un arma
 única: [WEAPON_quality]` (a colon sidesteps quality-adjective agreement)
 and `Si logras capturar o matar al líder, puedes tomar su arma.`
 
-**The trait row collapses in Spanish.**
+**The trait row collapses in Spanish, exactly as it does in German.**
 Odyssey's `Stat_ThingUniqueWeaponTrait_Label`, `WeaponTraits` **and**
 Core's pawn-trait `Traits` are all **Rasgos**; the disambiguated form is
 vanilla's own `StatsReport_WeaponTraits` = **Rasgos del arma**. Royalty's
@@ -98,7 +99,7 @@ lookup anyway; expect a collision.
 | monosword / plasmasword / zeushammer | `mono-espada` / `espada de plasma` / `martillo de Zeus` | | Royalty labels |
 | **monomolecular (adjective)** | **`mono-molecular`** — hyphenated | `monomolecular` | Royalty renders the *adjective* hyphenated 4/4, though its *noun* varies (`mono-espada` 2 / `monoespada` 3) |
 | tool: handle / point / edge / blade / head / shaft | `mango` (bladed, blunt) or `empuñadura` (axe, warhammer, ultratech) / `punta` / `filo` / `hoja` / `cabeza` / `ástil` | | Core+Royalty `tools.*.label` |
-| **cut / stab (DamageDef)** | **`corte` / `apuñalamiento`** | `puñalada` (that is the *hediff* label) | Core splits them: DamageDef `Stab`=`apuñalamiento`, HediffDef `Stab`=`puñalada`; both `Cut`=`corte`. Same trap as ko |
+| **cut / stab (DamageDef)** | **`corte` / `apuñalamiento`** | `puñalada` (that is the *hediff* label) | Core splits them: DamageDef `Stab`=`apuñalamiento`, HediffDef `Stab`=`puñalada`; both `Cut`=`corte`. Same trap as ko/de |
 | blunt / burn / flame (DamageDef) | `contusión` / `quemadura` / `llama` | | Core |
 | toxic \<damage\> label | postposed agreeing adjective: `arañazo tóxico`, so a toxic stab is `apuñalamiento tóxico` | a prefix | Core `ScratchToxic` |
 | bandaged / tended / sutured | `vendada` / `atendida` / `suturada` — **agree with their own wound noun's gender** | | Core `HediffComp_TendDuration`; `corte` (M) and `puñalada` (F) therefore differ |
@@ -124,7 +125,7 @@ The six Odyssey ports have official es labels, adjectives and — for four of
 them — descriptions matching our English word for word (`ornamental`,
 `feo`, `incrustación de oro`, `incrustación de jade`); copy those verbatim.
 `Lightweight` (`ligero`) and `Cumbersome` (`torpe`) need only their
-aim-vs-swing clause adapted. As in ko, Odyssey's `Ugly` adjective
+aim-vs-swing clause adapted. As in ko and de, Odyssey's `Ugly` adjective
 *indices* differ from ours: re-map by meaning (crude=`de aspecto
 horrible`, ugly=`horripilante`, monstrous=`horrible`).
 

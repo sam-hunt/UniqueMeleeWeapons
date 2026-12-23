@@ -1,7 +1,7 @@
 ---
 name: translate
 description: Generate, update, or audit mod localization (Keyed + DefInjected) for a target language, grounded in vanilla + Royalty RimWorld melee-weapon terminology for Unique Melee Weapons' weapon-trait / unique-weapon domain. Use when asked to add a language, update translations, or check translation freshness.
-argument-hint: "[language, e.g. French | update | check]"
+argument-hint: "[language, e.g. German | update | check]"
 ---
 
 # Translate
@@ -121,7 +121,8 @@ gets its terms grounded and recorded per `l10n/process.md`.
 `namerLabels`/`traitAdjectives` on top of Odyssey's `NamerUniqueWeapon`, plus
 `NamerStuffAdjectives.xml`), so the per-language glossary's RulePackDef
 section is load-bearing, not optional — read it before authoring or
-translating either field. The generic naming-grammar *techniques* (Spanish's parallel symbol families, French's
+translating either field. The generic naming-grammar *techniques* (German's
+inline gender markers, Spanish's parallel symbol families, French's
 rule-level constraints, Portuguese's literal hedge) live in
 `l10n/languages/<Language>.md` and `l10n/lessons.md`; only the worked
 application to this mod's own `namerLabels`/`traitAdjectives`/`stuff_adjective`

@@ -37,7 +37,7 @@ owns, both constrained by that namer:
   `mono-moléculaire`). An invariant colour compound (`rouge sang`, `noir
   carbone`) also works.
 - **`namerLabels` are bare lowercase nouns with NO marker** — as in
-  Spanish. Odyssey's fr namer never places an
+  Spanish, the inverse of German. Odyssey's fr namer never places an
   agreeing adjective or article beside `[weapon_type]`, precisely because
   its gender is unknowable there.
 
@@ -70,7 +70,7 @@ gender and postposes, so one form serves every weapon — Odyssey ships
 **The trait row does NOT collapse in French.** Odyssey's `WeaponTraits` is
 `Traits d'arme` and `Stat_ThingUniqueWeaponTrait_Label` is `Traits`, while
 Core's pawn-trait section header is `Éléments marquants :` — a different
-word entirely, unlike es (`Rasgos`), where weapon and
+word entirely, unlike de (`Merkmale`) and es (`Rasgos`), where weapon and
 pawn traits collide. Royalty's *persona* label is also `Traits`, but that
 is PWU's domain.
 
@@ -86,7 +86,7 @@ is PWU's domain.
 | **breach axe** | **`hache de brèche`** | `hache de siège` | Core `MeleeWeapon_BreachAxe.label` — official fr; still h-aspiré like plain `hache` |
 | tool: handle / point / edge / blade / head / shaft | `manche` (or `poignée` on the longsword) / `pointe` / `tranchant` / `lame` / `tête` / `hampe` | `fil` for edge | Core+Royalty `tools.*.label` |
 | tool capacity: cut / stab / blunt | `coupant` / `perçant` / `contondant` | | Core `ToolCapacityDef` — adjectives, so they cannot simply precede a noun like "dégâts" |
-| **cut / stab (DamageDef)** | **`taillade` / `blessure par lame`** | `perforation` (that is the *hediff* label) | Core splits them: HediffDef `Stab`=`perforation`, DamageDef `Stab`=`blessure par lame`; `Cut`=`taillade` in both. Same trap as ko/es |
+| **cut / stab (DamageDef)** | **`taillade` / `blessure par lame`** | `perforation` (that is the *hediff* label) | Core splits them: HediffDef `Stab`=`perforation`, DamageDef `Stab`=`blessure par lame`; `Cut`=`taillade` in both. Same trap as ko/de/es |
 | blunt / burn / flame (DamageDef) | `passage à tabac` / `brûlure` / `immolation` | | Core |
 | toxic \<damage\> label | postposed agreeing adjective: `lacération empoisonnée`, `morsure venimeuse` | a prefix | Core `ScratchToxic`, `ToxicBite` |
 | bandaged / sutured / set | `bandée` / `suturée` / `plâtrée` — **agree with their own wound noun** | | Core `HediffComp_TendDuration` |
@@ -95,7 +95,7 @@ is PWU's domain.
 | woozy / sedated | `vaseux` / `sous sédatif` | | Core `Anesthetic.stages.*` |
 | blood loss / bleed rate | `perte de sang` / `saignement` | `hémorragie` (that is the ITab header) | Core `BloodLoss.label`, `Stat_Hediff_TotalBleedFactor_Name` |
 | toxic buildup / anesthetic | `accumulation toxique` / `anesthésie` | | Core |
-| **Dodge (TextMote)** | **`Esquive`** — a NOUN, so match a parry mote to it as a noun (`Parade`) | a participle | Core `TextMote_Dodge`; es uses participles here, French does not |
+| **Dodge (TextMote)** | **`Esquive`** — a NOUN, so match a parry mote to it as a noun (`Parade`) | a participle | Core `TextMote_Dodge`; de and es both use participles here, French does not |
 | stun / EMP | `étourdir`/`étourdi` / **`IEM`** | `EMP`, `IEM` spelled out | Core `EMP.label`=`IEM`, `StunnedByEMP`=`Étourdi par une IEM` |
 | **stagger** | **`faire tituber`** (verb) | the StatDef label | Core glosses it in `StoppingPowerExplanation` ("feront tituber les cibles") and `failtype->a titubé`; `StaggerDurationFactor.label` is `facteur de progression du temps`, a vanilla mistranslation — do not propagate it |
 | melee armor penetration / melee damage multiplier | `pénétration d'armure en mêlée` / `multiplicateur de dégâts en mêlée` | | Core StatDefs |
@@ -117,7 +117,7 @@ The six Odyssey ports have official fr labels, and descriptions matching
 our English word for word for four of them (`ornemental`, `laid`,
 `incrusté d'or`, `incrusté de jade`); copy those verbatim. `Lightweight`
 (`léger`) and `Cumbersome` (`encombrant`) need only their aim-vs-swing
-clause adapted. As in ko and es, Odyssey's `Ugly` adjective *indices*
+clause adapted. As in ko, de and es, Odyssey's `Ugly` adjective *indices*
 differ from ours, so re-map by meaning — but replace all six ports'
 adjectives with invariant forms per the rule above.
 

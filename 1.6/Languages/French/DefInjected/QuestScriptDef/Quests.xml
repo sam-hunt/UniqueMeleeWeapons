@@ -67,7 +67,7 @@
     <li>questMapText->a master-forged weapon</li>
     <li>questMapText->savage warriors</li>
   -->
-  <!-- Only the plain subject / questMapFeature / questMapText families are needed:
+  <!-- Only the plain subject / questMapFeature / questMapText families are needed: unlike German,
        French consumes no oblique case forms of these. -->
   <UMW_OpportunitySite_Warband.questSubjectRules.rulesStrings>
     <li>subject->pillards tribaux</li>

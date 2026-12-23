@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ragged cut -->
+  <UMW_Cut_Ragged.label>ausgefranster Schnitt</UMW_Cut_Ragged.label>
+
+  <!-- EN: a ragged cut -->
+  <UMW_Cut_Ragged.labelNoun>ein ausgefranster Schnitt</UMW_Cut_Ragged.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <UMW_Cut_Ragged.labelNounPretty>{0} {1_gender ? am : an der} {lookup: {1}; decline; 6}</UMW_Cut_Ragged.labelNounPretty>
+
+  <!-- EN: A ragged, torn cut that bleeds freely and scars badly. -->
+  <UMW_Cut_Ragged.description>Ein ausgefranster, aufgerissener Schnitt, der stark blutet und schlimme Narben hinterlässt.</UMW_Cut_Ragged.description>
+
+  <!-- EN: bandaged -->
+  <UMW_Cut_Ragged.comps.0.labelTendedWell>bandagiert</UMW_Cut_Ragged.comps.0.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <UMW_Cut_Ragged.comps.0.labelTendedWellInner>vernäht</UMW_Cut_Ragged.comps.0.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <UMW_Cut_Ragged.comps.0.labelSolidTendedWell>geschient</UMW_Cut_Ragged.comps.0.labelSolidTendedWell>
+
+  <!-- EN: ragged scar -->
+  <UMW_Cut_Ragged.comps.2.permanentLabel>ausgefranste Narbe</UMW_Cut_Ragged.comps.2.permanentLabel>
+
+  <!-- EN: Cut off -->
+  <UMW_Cut_Ragged.injuryProps.destroyedLabel>Abgeschnitten</UMW_Cut_Ragged.injuryProps.destroyedLabel>
+
+  <!-- EN: Cut out -->
+  <UMW_Cut_Ragged.injuryProps.destroyedOutLabel>Herausgeschnitten</UMW_Cut_Ragged.injuryProps.destroyedOutLabel>
+
+
+  <!-- EN: rallied -->
+  <UMW_Rallied.label>angespornt</UMW_Rallied.label>
+
+  <!-- EN: Stirred by a rallying cry. For a time, pain is dulled and staggering blows are quickly shaken off. -->
+  <UMW_Rallied.description>Von einem Schlachtruf angespornt. Eine Zeit lang ist der Schmerz gedämpft, und das Taumeln nach harten Treffern legt sich schneller.</UMW_Rallied.description>
+
+
+  <!-- EN: sedative buildup -->
+  <UMW_SedativeBuildup.label>Sedierung</UMW_SedativeBuildup.label>
+
+  <!-- EN: A fast-acting sedative building up in the bloodstream. At high levels it renders creatures unconscious. -->
+  <UMW_SedativeBuildup.description>Ein schnell wirkendes Sedativum, das sich im Blutkreislauf ansammelt. In hohen Dosen macht es Kreaturen bewusstlos.</UMW_SedativeBuildup.description>
+
+  <!-- EN: dosed -->
+  <UMW_SedativeBuildup.stages.0.label>dosiert</UMW_SedativeBuildup.stages.0.label>
+
+  <!-- EN: woozy -->
+  <UMW_SedativeBuildup.stages.1.label>benommen</UMW_SedativeBuildup.stages.1.label>
+
+  <!-- EN: sedated -->
+  <UMW_SedativeBuildup.stages.2.label>bewusstlos</UMW_SedativeBuildup.stages.2.label>
+
+
+  <!-- EN: ragged stab -->
+  <UMW_Stab_Ragged.label>ausgefranster Stich</UMW_Stab_Ragged.label>
+
+  <!-- EN: a ragged stab wound -->
+  <UMW_Stab_Ragged.labelNoun>eine ausgefranste Stichwunde</UMW_Stab_Ragged.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <UMW_Stab_Ragged.labelNounPretty>{0} {1_gender ? am : an der} {lookup: {1}; decline; 6}</UMW_Stab_Ragged.labelNounPretty>
+
+  <!-- EN: A ragged, torn stab wound that bleeds freely and scars badly. -->
+  <UMW_Stab_Ragged.description>Eine ausgefranste, aufgerissene Stichwunde, die stark blutet und schlimme Narben hinterlässt.</UMW_Stab_Ragged.description>
+
+  <!-- EN: bandaged -->
+  <UMW_Stab_Ragged.comps.0.labelTendedWell>bandagiert</UMW_Stab_Ragged.comps.0.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <UMW_Stab_Ragged.comps.0.labelTendedWellInner>vernäht</UMW_Stab_Ragged.comps.0.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <UMW_Stab_Ragged.comps.0.labelSolidTendedWell>geschient</UMW_Stab_Ragged.comps.0.labelSolidTendedWell>
+
+  <!-- EN: ragged scar -->
+  <UMW_Stab_Ragged.comps.2.permanentLabel>ausgefranste Narbe</UMW_Stab_Ragged.comps.2.permanentLabel>
+
+  <!-- EN: Cut off -->
+  <UMW_Stab_Ragged.injuryProps.destroyedLabel>Abgeschnitten</UMW_Stab_Ragged.injuryProps.destroyedLabel>
+
+  <!-- EN: Cut out -->
+  <UMW_Stab_Ragged.injuryProps.destroyedOutLabel>Herausgeschnitten</UMW_Stab_Ragged.injuryProps.destroyedOutLabel>
+
+  <!-- EN: venomous stab -->
+  <UMW_VenomousStab.label>vergifteter Stich</UMW_VenomousStab.label>
+
+  <!-- EN: a venomous stab wound -->
+  <UMW_VenomousStab.labelNoun>eine vergiftete Stichwunde</UMW_VenomousStab.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <UMW_VenomousStab.labelNounPretty>{0} {1_gender ? am : an der} {lookup: {1}; decline; 6}</UMW_VenomousStab.labelNounPretty>
+
+  <!-- EN: A stab wound carrying a slow neurotoxic venom. The venom seeps into the blood until the wound is tended or heals over. -->
+  <UMW_VenomousStab.description>Eine Stichwunde, die ein langsam wirkendes Nervengift in sich trägt. Das Gift sickert ins Blut, bis die Wunde versorgt wird oder verheilt.</UMW_VenomousStab.description>
+
+  <!-- EN: bandaged -->
+  <UMW_VenomousStab.comps.0.labelTendedWell>bandagiert</UMW_VenomousStab.comps.0.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <UMW_VenomousStab.comps.0.labelTendedWellInner>vernäht</UMW_VenomousStab.comps.0.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <UMW_VenomousStab.comps.0.labelSolidTendedWell>geschient</UMW_VenomousStab.comps.0.labelSolidTendedWell>
+
+  <!-- EN: stab scar -->
+  <UMW_VenomousStab.comps.2.permanentLabel>Stichnarbe</UMW_VenomousStab.comps.2.permanentLabel>
+
+  <!-- EN: Cut off -->
+  <UMW_VenomousStab.injuryProps.destroyedLabel>Abgeschnitten</UMW_VenomousStab.injuryProps.destroyedLabel>
+
+  <!-- EN: Cut out -->
+  <UMW_VenomousStab.injuryProps.destroyedOutLabel>Herausgeschnitten</UMW_VenomousStab.injuryProps.destroyedOutLabel>
+
+</LanguageData>
