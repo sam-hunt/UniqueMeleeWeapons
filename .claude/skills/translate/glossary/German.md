@@ -222,8 +222,7 @@ and `Kriegsläufer-Schwerkrafthammer` (tools Hammerkopf, Griff). It was not
 adopted: Kriegsläufer sits one prefix from vanilla's `Kampfläufer` (the
 warwalker ruins), and Sam chose on 2026-12-21 to stay consistent with the
 family's shipped warcasket sets for now. If the family term changes, the two
-labels, their descriptions and lines 6, 14 and 66 of the German Workshop page
-move together; the full record is in the canonical
+labels and their descriptions move together; the full record is in the canonical
 `rimworld-l10n/languages/German.md`. Labels are hyphenated compounds,
 `einzigartiges Kriegssarg-Breitschwert` and `einzigartiger
 Kriegssarg-Gravitationshammer` (both end in relic-list nouns, Schwert and
