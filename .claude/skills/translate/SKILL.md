@@ -113,8 +113,8 @@ consistent across the two ThingDef labels and descriptions. This mod's own
 glossary records only the two weapon labels built on it. The vanilla-grounded
 answers live in `l10n/languages/<Language>.md`; this mod's coined terms
 (weapon-trait epithets, the WeaponCategoryDef labels, parry/warband/war-party
-vocabulary, ...) live in `glossary/<Language>.md`. All eight shipped
-languages have grounded tables; a ninth language starts from nothing and
+vocabulary, ...) live in `glossary/<Language>.md`. All nine shipped
+languages have grounded tables; a tenth language starts from nothing and
 gets its terms grounded and recorded per `l10n/process.md`.
 
 **This mod ships `RulePackDef` name-generation grammar** (weapon naming via
@@ -142,5 +142,6 @@ workflows verbatim. This mod's specifics on top:
 - `UMW_SettingsCategory` is that language's localized Workshop title and
   must stay in sync with the title line of
   `.steamworkshop/Description/<Language>.txt` — change both together.
+  German has no Workshop page, so its Keyed value has no title line to match.
 - The public roster (and credits) is CONTRIBUTING.md's localization table —
   update it in the same commit as any language addition or native review.

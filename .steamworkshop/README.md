@@ -16,7 +16,9 @@ kept outside the repo.
 
 One file per language, named after the RimWorld language folders in
 `1.6/Languages/`. English is the source of truth; the others are
-machine-assisted first passes pending native review. Format:
+machine-assisted first passes pending native review. German has no file: it
+ships in game only and its players get the English page
+(`l10n/workshop.md`). Format:
 
 - Line 1: the Workshop title for that language
 - Line 2: blank
@@ -40,9 +42,9 @@ differ: schinese, koreana, brazilian, latam, ...). The `release` skill diffs
 `English.txt` against the last stable release tag and refreshes the translations
 whenever it changed.
 
-All nine language files exist (initial pass 2026-08-18; Traditional Chinese
-added 2026-08-19); the non-English ones are machine-assisted first passes
-pending native review, and still need their first manual paste into the
-Workshop page's per-language edit UI. The 2026-08-19 pass also added
-Traditional Chinese to every file's Localization roster line, so all nine
-pages need a (re-)paste.
+Every shipped language but German has a file (initial pass 2026-08-18;
+Traditional Chinese added 2026-08-19); the non-English ones are
+machine-assisted first passes pending native review, and still need their
+first manual paste into the Workshop page's per-language edit UI. The
+2026-08-19 pass also added Traditional Chinese to every file's Localization
+roster line, so all nine pages need a (re-)paste.

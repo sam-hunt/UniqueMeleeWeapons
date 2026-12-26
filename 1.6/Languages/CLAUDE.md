@@ -29,6 +29,7 @@ grounding domain and glossary) and is validated deterministically by
 - **Workshop title coupling:** each language's `UMW_SettingsCategory` Keyed value is the localized
   Steam Workshop title and must equal line 1 of `.steamworkshop/Description/<Language>.txt`; always
   change the two together (English keeps `Unique Melee Weapons` in both).
+  German has no Workshop page, so its Keyed value has no title line to match.
 - **The public language roster lives in `CONTRIBUTING.md`** and must move in the same commit as
   any language change.
 - **Keyed files split by purpose:** `UMW_UI.xml` settings strings, `UMW_Combat.xml` in-combat
