@@ -1,6 +1,14 @@
 # TODOs
 
 - **Update/Add workshop images** with new VFEP uniques/katanas/CE/Eltex traits/settings page
+- **Guard the Harmony patch pass** before the next release: the `UniqueMeleeWeaponsMod` constructor
+  (`Source/1.6/Core/UniqueMeleeWeaponsMod.cs`) applies every patch class through one
+  `PatchAll(assembly)` call, so a class that throws leaves every later class unpatched. Swap the
+  call for the template's class-by-class loop (`~/dev/RimworldModTemplate/Source/1.7/ModInit.cs`:
+  each Harmony-attributed type through `CreateClassProcessor(type).Patch()` in its own try/catch, a
+  failure logged and skipped). The loop stays in the Mod constructor, ahead of
+  `ShaderDatabase_LoadShader_Fallback_Patch.Apply`, and the patch headers that say PatchAll
+  discovers them are reworded with it.
 
 ## Later
 
