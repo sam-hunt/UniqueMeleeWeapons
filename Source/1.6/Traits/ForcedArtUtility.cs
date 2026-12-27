@@ -17,6 +17,16 @@ public static class ForcedArtUtility
     // InitializeArt(Colony) below rather than losing the art guarantee.
     private static readonly FieldInfo TaleRefField = AccessTools.Field(typeof(CompArt), "taleRef");
 
+    // Called from ReflectionVerification.VerifyAll on every load (Core/ReflectionVerification.cs).
+    public static void VerifyReflection()
+    {
+        if (TaleRefField == null)
+        {
+            Log.Error("[Unique Melee Weapons] CompArt.taleRef field not found via reflection; forced-art traits "
+                + "will get their art at vanilla's tale odds. RimWorld API may have changed.");
+        }
+    }
+
     // True if weapon's rolled traits include one carrying ForcedArtExtension. Plain loop: the
     // CanShowArt postfix runs this on every sub-Excellent art thing a recreation scan touches.
     public static bool HasForcedArtTrait(ThingWithComps weapon)
@@ -54,9 +64,9 @@ public static class ForcedArtUtility
         }
         if (TaleRefField == null)
         {
-            // Reflection broken by a vanilla rename: vanilla init still yields art (the CanShowArt
-            // postfix lifts the quality bar), just at vanilla's tale odds instead of ours.
-            Log.Warning("[Unique Melee Weapons] CompArt.taleRef field not found; falling back to vanilla art initialization.");
+            // Reflection broken by a vanilla rename (reported at startup by VerifyReflection):
+            // vanilla init still yields art (the CanShowArt postfix lifts the quality bar), just
+            // at vanilla's tale odds instead of ours.
             art.InitializeArt(ArtGenerationContext.Colony);
             return;
         }

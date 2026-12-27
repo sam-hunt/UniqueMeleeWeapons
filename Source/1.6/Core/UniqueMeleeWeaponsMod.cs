@@ -31,8 +31,8 @@ namespace UniqueMeleeWeapons;
 // methods, so nothing a patch can throw leaves this constructor or UMW_Startup.Run.
 //
 // What the pass cannot see: a patch class that resolves a private vanilla member in a static
-// initialiser (AccessTools.FieldRefAccess) fails when the patch first RUNS, not when it is
-// applied, so a renamed field surfaces in play and not here.
+// initialiser fails when the patch first RUNS, not when it is applied. Those lookups are made
+// null-safe and reported at startup through Core/ReflectionVerification.cs.
 public class UniqueMeleeWeaponsMod : Mod
 {
     public static UniqueMeleeWeaponsSettings Settings { get; private set; }

@@ -117,7 +117,23 @@ public static class ShaderDatabase_LoadShader_Fallback_Patch
     private const string VanillaUIPath = "Map/CutoutComplexUI";
 
     private static readonly FieldInfo LookupField = AccessTools.Field(typeof(ShaderDatabase), "lookup");
-    private static bool warnedNoLookup;
+
+    // Called from ReflectionVerification.VerifyAll on every load (Core/ReflectionVerification.cs).
+    // Silent without VFE Pirates, like Apply: nothing then names our shader paths, so the
+    // prefix that reads the field is never applied.
+    public static void VerifyReflection()
+    {
+        if (ModLister.GetActiveModWithIdentifier(VfepPackageId, ignorePostfix: true) == null)
+        {
+            return;
+        }
+        if (LookupField == null || LookupField.FieldType != typeof(Dictionary<string, Shader>))
+        {
+            Log.Error("[Unique Melee Weapons] ShaderDatabase.lookup field not found via reflection; the VFE Pirates "
+                + "warcasket uniques may lose their mask after a mid-session language change until the game is "
+                + "restarted. RimWorld API may have changed.");
+        }
+    }
 
     // Called once, from the Mod constructor (timing in the header). Returns without patching
     // when VFE Pirates is not active, since nothing then names our shader paths.
@@ -157,18 +173,12 @@ public static class ShaderDatabase_LoadShader_Fallback_Patch
         }
 
         // (2) Drop any cached entry for our paths so the original re-probes the live bundle.
-        // Resolved by name, so a vanilla rename would silently bring the reload bug back:
-        // say so once rather than skip quietly.
+        // Resolved by name, so a vanilla rename would bring the reload bug back: VerifyReflection
+        // reports that at startup, and here the step is skipped.
         if (LookupField?.GetValue(null) is Dictionary<string, Shader> lookup)
         {
             lookup.Remove(MixPath);
             lookup.Remove(MixUIPath);
-        }
-        else if (!warnedNoLookup)
-        {
-            warnedNoLookup = true;
-            Log.Warning("[Unique Melee Weapons] ShaderDatabase.lookup not found; unique weapons may lose their " +
-                        "mask after a mid-session language change until the game is restarted.");
         }
 
         // (1) Probe every path the call names; one failure degrades the whole call.

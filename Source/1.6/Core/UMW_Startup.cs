@@ -17,6 +17,9 @@ public static class UMW_Startup
 {
     public static void Run()
     {
+        // First, and independent of everything below: report any private vanilla member that
+        // has drifted (Core/ReflectionVerification.cs). It only reads caches and logs.
+        ReflectionVerification.VerifyAll();
         // Rebuild the set of weapons we own (per-weapon settings rows, pool filtering, the
         // warband quest gate) from the fresh DefDatabase, so the cached instances — and the
         // rows' label sort order — follow the active language.

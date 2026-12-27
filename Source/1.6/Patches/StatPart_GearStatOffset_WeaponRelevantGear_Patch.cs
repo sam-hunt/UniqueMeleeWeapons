@@ -29,20 +29,33 @@ namespace UniqueMeleeWeapons.Patches;
 // 250c3c0 and 210ba8a learned to stay out of. The body runs only when vanilla said false and the
 // part includes the weapon, and its one stat read is the weapon's own, per-thing cached.
 //
-// The two private fields are read through FieldRefAccess resolved once. GetInfoCardHyperlinks
-// still lists apparel only (vanilla), accepted: the line is the information.
+// The two private fields are read through field refs resolved once, null when either has
+// drifted (Core/ReflectionVerification.cs): the postfix then leaves vanilla's answer alone and
+// the gap is back. GetInfoCardHyperlinks still lists apparel only (vanilla), accepted: the line
+// is the information.
 [HarmonyPatch(typeof(StatPart_GearStatOffset), "PawnWearingRelevantGear")]
 public static class StatPart_GearStatOffset_WeaponRelevantGear_Patch
 {
     private static readonly AccessTools.FieldRef<StatPart_GearStatOffset, StatDef> ApparelStat =
-        AccessTools.FieldRefAccess<StatPart_GearStatOffset, StatDef>("apparelStat");
+        ReflectionVerification.FieldRefOrNull<StatPart_GearStatOffset, StatDef>("apparelStat");
 
     private static readonly AccessTools.FieldRef<StatPart_GearStatOffset, bool> IncludeWeapon =
-        AccessTools.FieldRefAccess<StatPart_GearStatOffset, bool>("includeWeapon");
+        ReflectionVerification.FieldRefOrNull<StatPart_GearStatOffset, bool>("includeWeapon");
+
+    // Called from ReflectionVerification.VerifyAll on every load.
+    public static void VerifyReflection()
+    {
+        if (ApparelStat == null || IncludeWeapon == null)
+        {
+            Log.Error("[Unique Melee Weapons] StatPart_GearStatOffset.apparelStat or includeWeapon field not found via "
+                + "reflection; a wielded weapon's stat offsets will not be listed under Relevant gear. "
+                + "RimWorld API may have changed.");
+        }
+    }
 
     public static void Postfix(StatPart_GearStatOffset __instance, Pawn pawn, ref bool __result)
     {
-        if (__result || pawn == null || !IncludeWeapon(__instance))
+        if (__result || pawn == null || ApparelStat == null || IncludeWeapon == null || !IncludeWeapon(__instance))
         {
             return;
         }

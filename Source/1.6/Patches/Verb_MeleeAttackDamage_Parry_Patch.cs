@@ -37,9 +37,21 @@ namespace UniqueMeleeWeapons.Patches;
 public static class Verb_MeleeAttackDamage_Parry_Patch
 {
     // surpriseAttack is protected on Verse.Verb (set by TryStartCastOn); vanilla zeroes both the
-    // miss and dodge rolls for surprise attacks and a parry must not outclass them.
+    // miss and dodge rolls for surprise attacks and a parry must not outclass them. Null when
+    // the field has drifted (Core/ReflectionVerification.cs): the surprise gate is then skipped
+    // and everything else stands, the smaller loss beside a guard trait that never parries.
     private static readonly AccessTools.FieldRef<Verb, bool> SurpriseAttackRef =
-        AccessTools.FieldRefAccess<Verb, bool>("surpriseAttack");
+        ReflectionVerification.FieldRefOrNull<Verb, bool>("surpriseAttack");
+
+    // Called from ReflectionVerification.VerifyAll on every load.
+    public static void VerifyReflection()
+    {
+        if (SurpriseAttackRef == null)
+        {
+            Log.Error("[Unique Melee Weapons] Verb.surpriseAttack field not found via reflection; "
+                + "parry traits will also parry surprise attacks. RimWorld API may have changed.");
+        }
+    }
 
     public static bool Prefix(Verb_MeleeAttackDamage __instance, LocalTargetInfo target,
         ref DamageWorker.DamageResult __result)
@@ -50,7 +62,7 @@ public static class Verb_MeleeAttackDamage_Parry_Patch
         }
         // Vanilla's dodge gates, mirrored: no parry when surprised, downed or off their feet
         // (IsTargetImmobile), or busy with a non-melee (ranged) verb.
-        if (SurpriseAttackRef(__instance)
+        if ((SurpriseAttackRef != null && SurpriseAttackRef(__instance))
             || victim.Downed
             || victim.GetPosture() != PawnPosture.Standing)
         {

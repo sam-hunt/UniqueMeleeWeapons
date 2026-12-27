@@ -12,6 +12,13 @@ errors, localization, mod detection, the published contracts) are in the root `C
   that costs). **Every Harmony apply is caught and logged where it is made**, so a drifted target
   costs one patch: `Log.Error` for a vanilla target (the smoke test gates on it), `Log.Warning`
   for a foreign one.
+- **A private vanilla member reached by name follows the family's reflection-verification
+  pattern** (`Core/ReflectionVerification.cs`; its header has the failure it prevents). The owner
+  caches it so the lookup cannot throw (`AccessTools.Field`, or
+  `ReflectionVerification.FieldRefOrNull` for a ref accessor, never the string overload of
+  `AccessTools.FieldRefAccess` in a static initialiser), null-guards every use so a miss degrades
+  to the smallest loss, and exposes a `VerifyReflection()` that `Log.Error`s the member and what
+  the player loses. Add the call to `VerifyAll`; the member name stays in its one owner.
 - Three patch files deliberately carry no attribute and are applied conditionally, so an install
   with no consumer places no detour at all: `ShaderDatabase_LoadShader_Fallback_Patch` (from the
   Mod ctor while VFEP is active, because the shader loader runs in def `PostLoad`, before
