@@ -1,14 +1,5 @@
 # TODOs
 
-- **Make the private-field refs in patch classes degrade**: `Verb_MeleeAttackDamage_Parry_Patch`
-  (`Verb.surpriseAttack`) and `StatPart_GearStatOffset_WeaponRelevantGear_Patch` (`apparelStat`,
-  `includeWeapon`) resolve private vanilla fields through `AccessTools.FieldRefAccess` in static
-  initialisers. That throws on a renamed field, and the initialiser runs when the patch first
-  executes in play, so the guarded patch pass never sees it: the failure would be a
-  `TypeInitializationException` out of the patched vanilla method on every call (every vanilla
-  melee hit, for the parry patch). Inferred from the Harmony decompile, not reproduced. Resolve
-  them at apply time and skip the patch with a logged error on a miss.
-
 ## Later
 
 - **Update/Add workshop images** with new VFEP uniques/katanas/CE/Eltex traits/settings page
