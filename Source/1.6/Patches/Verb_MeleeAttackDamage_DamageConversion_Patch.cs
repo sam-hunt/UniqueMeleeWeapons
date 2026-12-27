@@ -18,7 +18,8 @@ namespace UniqueMeleeWeapons.Patches;
 // Cost: gated exactly like the on-hit-effects postfix — EquipmentSource is null for every natural
 // attack (animals/mechs/fists bail first), and non-unique weapons fail the CompUniqueWeapon check.
 // When nothing matches we return the original enumerable unchanged (no wrapper, no allocation); only an
-// actual conversion-traited weapon pays for the wrapping iterator. Discovered by PatchAll().
+// actual conversion-traited weapon pays for the wrapping iterator. Discovered by the
+// Mod constructor's patch pass.
 //
 // The body lives in MeleeDamageConversionResolver so the Combat Extended hook on CE's sibling verb
 // (Patches/CombatExtended/Verb_MeleeAttackCE_DamageConversion_Patch.cs) rebuilds CE's DamageInfos identically:

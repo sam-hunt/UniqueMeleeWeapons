@@ -18,7 +18,7 @@ namespace UniqueMeleeWeapons.Patches;
 //
 // Cost mirrors the other melee postfixes: non-unique weapons fail the CompUniqueWeapon check and
 // bail before allocating. No caching/flush — recomputed each swing from the live trait list.
-// Discovered automatically by PatchAll().
+// Discovered automatically by the Mod constructor's patch pass.
 //
 // ARMOR PENETRATION ORDER: factors first, then the floors, highest floor wins. Two floor kinds
 // (see MeleeToolMod): the flat floor is compared as-is against the scaled result; the quality floor

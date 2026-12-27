@@ -6,15 +6,21 @@ errors, localization, mod detection, the published contracts) are in the root `C
 
 ## Patching
 
-- `PatchAll()` in `Core/UniqueMeleeWeaponsMod.cs` picks up every `[HarmonyPatch]` class. Three
-  patch files deliberately carry no attribute and are applied conditionally, so an install with no
-  consumer places no detour at all: `ShaderDatabase_LoadShader_Fallback_Patch` (from the Mod ctor
-  while VFEP is active, because the shader loader runs in def `PostLoad`, before `CallAll`),
-  `PawnRenderUtility_DrawCarriedWeapon_Patch` (from `UMW_Startup.Run`, only if a def consumes its
-  extension) and the Combat Extended hooks under `Patches/CombatExtended/` (from `UMW_Startup.Run`,
-  only while CE is active; `CombatExtendedCompat.cs` owns the lifecycle, one file per hook beside
-  it). Their headers say why; don't "tidy" them back into `PatchAll`.
-- **Patch-timing hazard (foreign targets):** `PatchAll()` runs from the `Mod` ctor, before any defs
+- The patch pass in `Core/UniqueMeleeWeaponsMod.cs` picks up every `[HarmonyPatch]` class, one
+  class at a time, each in its own try/catch, never through `Harmony.PatchAll`: that stops at the
+  first class that throws and lets the exception out of the `Mod` ctor (its header lists what
+  that costs). **Every Harmony apply is caught and logged where it is made**, so a drifted target
+  costs one patch: `Log.Error` for a vanilla target (the smoke test gates on it), `Log.Warning`
+  for a foreign one.
+- Three patch files deliberately carry no attribute and are applied conditionally, so an install
+  with no consumer places no detour at all: `ShaderDatabase_LoadShader_Fallback_Patch` (from the
+  Mod ctor while VFEP is active, because the shader loader runs in def `PostLoad`, before
+  `CallAll`), `PawnRenderUtility_DrawCarriedWeapon_Patch` (from `UMW_Startup.Run`, only if a def
+  consumes its extension) and the Combat Extended hooks under `Patches/CombatExtended/` (from
+  `UMW_Startup.Run`, only while CE is active; `CombatExtendedCompat.cs` owns the lifecycle, one
+  file per hook beside it). Their headers say why; don't "tidy" them back into the attributed
+  pass.
+- **Patch-timing hazard (foreign targets):** the patch pass runs from the `Mod` ctor, before any defs
   load. Applying a detour JIT-compiles the target and runs its declaring type's static ctor, so a
   patch on ANOTHER MOD's method can permanently break that mod when its cctor resolves defs (the
   BetterTradersGuild v1.1.0 CWTL incident). The only foreign targets are the Combat Extended hooks,

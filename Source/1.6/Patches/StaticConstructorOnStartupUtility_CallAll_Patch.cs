@@ -32,7 +32,7 @@ namespace UniqueMeleeWeapons.Patches;
 // DefOf rebinding and full language injection — on the first load and on every reload, and it
 // stays correct for any future reload trigger because it hooks the load pipeline, not the
 // language switch. On the first load the patch is armed in time because mod constructors (where
-// PatchAll runs) execute at the very start of LoadAllPlayData.
+// the patch pass runs) execute at the very start of LoadAllPlayData.
 //
 // The trap this replaces: a postfix on PlayDataLoader.DoPlayLoad itself LOOKS equivalent but
 // fires before those queued delegates — i.e. before DefInjected is applied — and would rebuild
@@ -43,7 +43,7 @@ namespace UniqueMeleeWeapons.Patches;
 // reload stays best-effort for us exactly as it is for vanilla.
 //
 // Everything Run() calls must stay idempotent: reloads make this fire repeatedly per process,
-// and the Mod constructor re-runs PatchAll on each reload besides.
+// and the Mod constructor re-runs the patch pass on each reload besides.
 [HarmonyPatch(typeof(StaticConstructorOnStartupUtility), nameof(StaticConstructorOnStartupUtility.CallAll))]
 public static class StaticConstructorOnStartupUtility_CallAll_Patch
 {

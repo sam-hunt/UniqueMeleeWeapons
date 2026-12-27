@@ -36,7 +36,7 @@ namespace UniqueMeleeWeapons.Patches;
 // see the comment there for why nothing else needs invalidating.
 //
 // The null-conditional on Settings is defensive only: the mod constructor assigns Settings before
-// PatchAll installs this postfix, so no call our patch can observe precedes it.
+// the patch pass installs this postfix, so no call our patch can observe precedes it.
 [HarmonyPatch(typeof(ThingSetMakerUtility), nameof(ThingSetMakerUtility.CanGenerate))]
 public static class ThingSetMakerUtility_CanGenerate_Patch
 {

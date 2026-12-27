@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using System.Reflection;
 using HarmonyLib;
@@ -77,8 +78,8 @@ namespace UniqueMeleeWeapons.Patches;
 // every one of our paths in the call to its vanilla counterpart, and the original method then
 // resolves and pairs those exactly as it does for an ordinary CutoutComplex weapon.
 //
-// Patch timing: no [HarmonyPatch] attribute, so PatchAll skips it; Apply runs from the Mod
-// constructor right after PatchAll, gated on the mod being active. That is safe and early
+// Patch timing: no [HarmonyPatch] attribute, so the patch pass skips it; Apply runs from the Mod
+// constructor right after the pass, gated on the mod being active. That is safe and early
 // enough on both counts. The active mod list is fixed for the life of the process (the game
 // restarts to change it) and is already final when Mod subclasses are constructed:
 // LoadedModManager.LoadAllActiveMods runs InitializeMods (which evaluates LoadFolders'
@@ -120,15 +121,29 @@ public static class ShaderDatabase_LoadShader_Fallback_Patch
 
     // Called once, from the Mod constructor (timing in the header). Returns without patching
     // when VFE Pirates is not active, since nothing then names our shader paths.
+    //
+    // A failure is caught here, like a class in the Mod constructor's patch pass (its header):
+    // an exception leaving that constructor would cost the settings window, where a missing
+    // guard costs only the degrade-to-vanilla path. AccessTools.Method returns null on a
+    // miss and Harmony throws on the null, so a drifted LoadShader signature lands here too.
     public static void Apply(Harmony harmony)
     {
         if (ModLister.GetActiveModWithIdentifier(VfepPackageId, ignorePostfix: true) == null)
         {
             return;
         }
-        var original = AccessTools.Method(typeof(ShaderDatabase), nameof(ShaderDatabase.LoadShader),
-            new[] { typeof(string), typeof(string), typeof(Shader).MakeByRefType(), typeof(Shader).MakeByRefType() });
-        harmony.Patch(original, prefix: new HarmonyMethod(typeof(ShaderDatabase_LoadShader_Fallback_Patch), nameof(Prefix)));
+        try
+        {
+            var original = AccessTools.Method(typeof(ShaderDatabase), nameof(ShaderDatabase.LoadShader),
+                new[] { typeof(string), typeof(string), typeof(Shader).MakeByRefType(), typeof(Shader).MakeByRefType() });
+            harmony.Patch(original, prefix: new HarmonyMethod(typeof(ShaderDatabase_LoadShader_Fallback_Patch), nameof(Prefix)));
+        }
+        catch (Exception e)
+        {
+            Log.Error("[Unique Melee Weapons] Could not patch ShaderDatabase.LoadShader; if the mix shader fails to load, "
+                + "the VFE Pirates warcasket uniques will not fall back to the vanilla shader. " + e);
+            return;
+        }
         Log.Message("[Unique Melee Weapons] VFE Pirates active; patched ShaderDatabase.LoadShader to guard the mix shader.");
     }
 

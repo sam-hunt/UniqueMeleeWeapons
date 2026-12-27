@@ -31,7 +31,7 @@ namespace UniqueMeleeWeapons.Patches;
 // lines vanilla also emits are intentionally dropped — they are inert on a melee weapon (1.6/Defs/CLAUDE.md),
 // so printing them would claim an effect that never fires.
 //
-// Discovered automatically by PatchAll().
+// Discovered automatically by the Mod constructor's patch pass.
 [HarmonyPatch(typeof(CompUniqueWeapon), nameof(CompUniqueWeapon.SpecialDisplayStats))]
 public static class CompUniqueWeapon_TraitStats_Patch
 {

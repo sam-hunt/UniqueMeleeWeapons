@@ -12,7 +12,7 @@ namespace UniqueMeleeWeapons.Patches;
 // MeleeTraitEffectExtension effects. Gating on EquipmentSource having a
 // CompUniqueWeapon makes natural attacks and non-unique weapons no-ops. This mirrors how
 // vanilla Verb already reaches trait data off the verb (the burstShotSpeedMultiplier
-// loop). Discovered automatically by PatchAll() in UniqueMeleeWeaponsMod.
+// loop). Discovered automatically by the patch pass in UniqueMeleeWeaponsMod.
 //
 // The body lives in MeleeOnHitTraitResolver so the Combat Extended hook on CE's sibling verb
 // (Patches/CombatExtended/Verb_MeleeAttackCE_OnHitTraits_Patch.cs) runs the identical logic off a plain
