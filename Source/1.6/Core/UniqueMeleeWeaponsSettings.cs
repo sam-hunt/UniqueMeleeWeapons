@@ -33,10 +33,10 @@ namespace UniqueMeleeWeapons;
 // (ToggleRow below is the family model; ModIntegrations owns names, colours and activity). Rows that
 // come from defs cannot do that for an absent def, so the ones an optional mod owns sit under a
 // tri-state group header for that mod (DrawGroupHeader below) which is what stays visible and labelled
-// while the mod is missing (Settings_Weapons.cs, Settings_Traits.cs). Two sanctioned exceptions hide
-// instead, each saying why at its hide site: a row that only tunes a compat shim for the other mod's
-// own content (Settings_Compat.cs), and a row derived from data no loaded def provides
-// (Settings_Traders.cs, the outlander rows).
+// while the mod is missing (Settings_Weapons.cs, Settings_Traits.cs). The rules sanction three kinds of
+// row that hide instead, each saying why at its hide site, and this window has two of them: a row that
+// only tunes a compat shim for the other mod's own content (Settings_Compat.cs), and a row derived from
+// data no loaded def provides (Settings_Traders.cs, the outlander rows).
 //
 // Three more patterns to copy rather than re-derive: a collection-valued setting scribes with
 // Scribe_Collections, which means it must re-create itself on load (Settings_Weapons.cs); a setting that
